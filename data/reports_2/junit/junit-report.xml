@@ -1,0 +1,155 @@
+<testsuites id="" name="" tests="11" failures="2" skipped="0" errors="0" time="104.886362">
+<testsuite name="login.spec.ts" timestamp="2026-07-09T11:56:22.343Z" hostname="chrome" tests="11" failures="2" skipped="0" time="97.981" errors="0">
+<testcase name="Login Tests @login › valid login redirects to secure area @smoke @positive" classname="login.spec.ts" time="8.039">
+</testcase>
+<testcase name="Login Tests @login › logout after login redirects back to login @smoke" classname="login.spec.ts" time="7.695">
+</testcase>
+<testcase name="Login Tests @login › invalid username shows error @regression @negative" classname="login.spec.ts" time="7.942">
+</testcase>
+<testcase name="Login Tests @login › invalid password shows error @regression @negative" classname="login.spec.ts" time="21.168">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [chrome] › login.spec.ts:46:7 › Login Tests @login › invalid password shows error @regression @negative 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('#flash')
+    Timeout: 10000ms
+    - Expected substring  - 1
+    + Received string     + 4
+
+    - Your password is invalid
+    +
+    +             Your username is invalid!
+    +             ×
+    +           
+
+    Call log:
+      - Expect "toContainText" with timeout 10000ms
+      - waiting for locator('#flash')
+        23 × locator resolved to <div id="flash" data-alert="" class="flash error">…</div>
+           - unexpected value "
+                Your username is invalid!
+                ×
+              "
+
+
+       at ..\..\pages\BasePage.ts:70
+
+      68 |
+      69 |   async assertText(selector: string, text: string) {
+    > 70 |     await expect(this.page.locator(selector)).toContainText(text);
+         |                                               ^
+      71 |   }
+      72 |
+      73 |   async assertUrl(path: string) {
+        at LoginPage.assertText (C:\Users\arvin\Documents\frameworks\playwright-js\pages\BasePage.ts:70:47)
+        at LoginPage.assertFlashMessage (C:\Users\arvin\Documents\frameworks\playwright-js\pages\LoginPage.ts:41:16)
+        at C:\Users\arvin\Documents\frameworks\playwright-js\tests\specs\login.spec.ts:48:21
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\test-results\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\test-results\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Login Tests @login › empty credentials shows error @regression @negative" classname="login.spec.ts" time="6.985">
+</testcase>
+<testcase name="Login Tests @login › [data-driven] login 1: &quot;tomsmith&quot; @regression" classname="login.spec.ts" time="5.829">
+</testcase>
+<testcase name="Login Tests @login › [data-driven] login 2: &quot;invalidUser&quot; @regression" classname="login.spec.ts" time="15.87">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [chrome] › login.spec.ts:59:9 › Login Tests @login › [data-driven] login 2: "invalidUser" @regression 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('#flash')
+    Expected substring: "Your username is invalid"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toContainText" with timeout 10000ms
+      - waiting for locator('#flash')
+        - waiting for" https://the-internet.herokuapp.com/login" navigation to finish...
+        - navigated to "https://the-internet.herokuapp.com/login"
+
+
+       at ..\..\pages\BasePage.ts:70
+
+      68 |
+      69 |   async assertText(selector: string, text: string) {
+    > 70 |     await expect(this.page.locator(selector)).toContainText(text);
+         |                                               ^
+      71 |   }
+      72 |
+      73 |   async assertUrl(path: string) {
+        at LoginPage.assertText (C:\Users\arvin\Documents\frameworks\playwright-js\pages\BasePage.ts:70:47)
+        at LoginPage.assertFlashMessage (C:\Users\arvin\Documents\frameworks\playwright-js\pages\LoginPage.ts:41:16)
+        at C:\Users\arvin\Documents\frameworks\playwright-js\tests\specs\login.spec.ts:61:23
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\..\test-results\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\..\test-results\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\..\test-results\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\..\test-results\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\..\test-results\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Login Tests @login › [data-driven] login 3: &quot;tomsmith&quot; @regression" classname="login.spec.ts" time="6.73">
+</testcase>
+<testcase name="Login Tests @login › all login form fields are enabled @regression" classname="login.spec.ts" time="6.937">
+</testcase>
+<testcase name="Login Tests @login › username field can be cleared @regression" classname="login.spec.ts" time="5.334">
+</testcase>
+<testcase name="Login Tests @login › login page is displayed on load @smoke" classname="login.spec.ts" time="5.452">
+</testcase>
+</testsuite>
+</testsuites>

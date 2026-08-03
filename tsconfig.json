@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target":           "ES2020",
+    "module":           "CommonJS",
+    "moduleResolution": "node",
+    "lib":              ["ES2020", "DOM"],
+    "strict":           false,
+    "esModuleInterop":  true,
+    "resolveJsonModule": true,
+    "outDir":           "./dist",
+    "baseUrl":          ".",
+    "paths": {
+      "@pages/*":    ["pages/*"],
+      "@fixtures/*": ["tests/fixtures/*"]
+    },
+    "types": ["node", "@playwright/test"]
+  },
+  "include": ["tests/**/*.ts", "pages/**/*.ts", "cucumber/**/*.ts", "playwright.config.ts"]
+}

@@ -1,0 +1,26 @@
+<testsuites id="" name="" tests="11" failures="0" skipped="0" errors="0" time="78.595169">
+<testsuite name="login.spec.ts" timestamp="2026-07-08T20:43:32.946Z" hostname="chrome" tests="11" failures="0" skipped="0" time="76.21" errors="0">
+<testcase name="Login Tests @login › valid login redirects to secure area @smoke @positive" classname="login.spec.ts" time="9.007">
+</testcase>
+<testcase name="Login Tests @login › logout after login redirects back to login @smoke" classname="login.spec.ts" time="8.067">
+</testcase>
+<testcase name="Login Tests @login › invalid username shows error @regression @negative" classname="login.spec.ts" time="7.257">
+</testcase>
+<testcase name="Login Tests @login › invalid password shows error @regression @negative" classname="login.spec.ts" time="8.035">
+</testcase>
+<testcase name="Login Tests @login › empty credentials shows error @regression @negative" classname="login.spec.ts" time="7.127">
+</testcase>
+<testcase name="Login Tests @login › [data-driven] login 1: &quot;tomsmith&quot; @regression" classname="login.spec.ts" time="6.203">
+</testcase>
+<testcase name="Login Tests @login › [data-driven] login 2: &quot;invalidUser&quot; @regression" classname="login.spec.ts" time="7.849">
+</testcase>
+<testcase name="Login Tests @login › [data-driven] login 3: &quot;tomsmith&quot; @regression" classname="login.spec.ts" time="6.573">
+</testcase>
+<testcase name="Login Tests @login › all login form fields are enabled @regression" classname="login.spec.ts" time="5.658">
+</testcase>
+<testcase name="Login Tests @login › username field can be cleared @regression" classname="login.spec.ts" time="5.453">
+</testcase>
+<testcase name="Login Tests @login › login page is displayed on load @smoke" classname="login.spec.ts" time="4.981">
+</testcase>
+</testsuite>
+</testsuites>

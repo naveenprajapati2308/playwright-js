@@ -1,0 +1,38 @@
+{
+  "name": "playwright-js-framework",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript Test Automation Framework with full reporting",
+  "scripts": {
+    "pw:install": "playwright install --with-deps",
+    "pw:run": "playwright test",
+    "pw:run:smoke": "playwright test --grep @smoke",
+    "pw:run:regression": "playwright test --grep @regression",
+    "pw:run:headed": "playwright test --headed",
+    "pw:run:debug": "playwright test --debug",
+    "pw:ui": "playwright test --ui",
+    "pw:report": "playwright show-report reports/playwright-html",
+    "cucumber:run": "cucumber-js --config cucumber/cucumber.config.ts",
+    "cucumber:smoke": "cucumber-js --config cucumber/cucumber.config.ts --tags @smoke",
+    "cucumber:regression": "cucumber-js --config cucumber/cucumber.config.ts --tags @regression",
+    "allure:generate": "allure generate reports/allure-results --clean -o reports/allure-report",
+    "allure:open": "allure open reports/allure-report",
+    "allure:serve": "allure serve reports/allure-results",
+    "test": "npm run pw:run && npm run cucumber:run",
+    "test:report": "npm run test && npm run allure:generate"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.3.1",
+    "@cucumber/pretty-formatter": "^1.0.1",
+    "@playwright/test": "^1.41.2",
+    "@types/node": "^20.11.5",
+    "allure-js-commons": "^3.0.0-beta.3",
+    "allure-playwright": "^3.0.0-beta.3",
+    "cucumber-html-reporter": "^7.0.0",
+    "dotenv": "^16.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}

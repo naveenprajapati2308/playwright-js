@@ -1,0 +1,634 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/specs/login.spec.ts",
+      "--project=chrome"
+    ],
+    "configFile": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\playwright.config.ts",
+    "rootDir": "C:/Users/arvin/Documents/frameworks/playwright-js/tests/specs",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/arvin/Documents/frameworks/playwright-js/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chrome",
+        "name": "chrome",
+        "testDir": "C:/Users/arvin/Documents/frameworks/playwright-js/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "reports/playwright-html",
+          "open": "never"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "reports/junit/junit-report.xml"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/json/test-results.json"
+        }
+      ],
+      [
+        "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        {
+          "detail": true,
+          "outputFolder": "reports/allure-results",
+          "suiteTitle": false
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 8,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login Tests @login",
+          "file": "login.spec.ts",
+          "line": 6,
+          "column": 6,
+          "specs": [
+            {
+              "title": "valid login redirects to secure area @smoke @positive",
+              "ok": true,
+              "tags": [
+                "login",
+                "smoke",
+                "positive"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8039,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enter credentials",
+                          "duration": 2047
+                        },
+                        {
+                          "title": "Assert success",
+                          "duration": 327
+                        }
+                      ],
+                      "startTime": "2026-07-09T11:56:23.793Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-3c0e7c4ad4ba5b71bf6a",
+              "file": "login.spec.ts",
+              "line": 19,
+              "column": 7
+            },
+            {
+              "title": "logout after login redirects back to login @smoke",
+              "ok": true,
+              "tags": [
+                "login",
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7695,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Logout",
+                          "duration": 805
+                        }
+                      ],
+                      "startTime": "2026-07-09T11:56:32.315Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-aa3ea5ce0c0ef8c283c2",
+              "file": "login.spec.ts",
+              "line": 29,
+              "column": 7
+            },
+            {
+              "title": "invalid username shows error @regression @negative",
+              "ok": true,
+              "tags": [
+                "login",
+                "regression",
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7942,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-09T11:56:40.075Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-c194bf44a35b61f3eaf9",
+              "file": "login.spec.ts",
+              "line": 41,
+              "column": 7
+            },
+            {
+              "title": "invalid password shows error @regression @negative",
+              "ok": false,
+              "tags": [
+                "login",
+                "regression",
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 21168,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#flash')\nTimeout: 10000ms\n\u001b[32m- Expected substring  - 1\u001b[39m\n\u001b[31m+ Received string     + 4\u001b[39m\n\n\u001b[32m- Your password is invalid\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+             Your username is invalid!\u001b[39m\n\u001b[31m+             ×\u001b[39m\n\u001b[31m+ \u001b[43m          \u001b[49m\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#flash')\u001b[22m\n\u001b[2m    23 × locator resolved to <div id=\"flash\" data-alert=\"\" class=\"flash error\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"\u001b[22m\n\u001b[2m            Your username is invalid!\u001b[22m\n\u001b[2m            ×\u001b[22m\n\u001b[2m          \"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#flash')\nTimeout: 10000ms\n\u001b[32m- Expected substring  - 1\u001b[39m\n\u001b[31m+ Received string     + 4\u001b[39m\n\n\u001b[32m- Your password is invalid\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+             Your username is invalid!\u001b[39m\n\u001b[31m+             ×\u001b[39m\n\u001b[31m+ \u001b[43m          \u001b[49m\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#flash')\u001b[22m\n\u001b[2m    23 × locator resolved to <div id=\"flash\" data-alert=\"\" class=\"flash error\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"\u001b[22m\n\u001b[2m            Your username is invalid!\u001b[22m\n\u001b[2m            ×\u001b[22m\n\u001b[2m          \"\u001b[22m\n\n    at LoginPage.assertText (C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts:70:47)\n    at LoginPage.assertFlashMessage (C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\LoginPage.ts:41:16)\n    at C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\tests\\specs\\login.spec.ts:48:21",
+                        "location": {
+                          "file": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts",
+                          "column": 47,
+                          "line": 70
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\pages\\BasePage.ts:70\n\n\u001b[0m \u001b[90m 68 |\u001b[39m\n \u001b[90m 69 |\u001b[39m   \u001b[36masync\u001b[39m assertText(selector\u001b[33m:\u001b[39m string\u001b[33m,\u001b[39m text\u001b[33m:\u001b[39m string) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 70 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector))\u001b[33m.\u001b[39mtoContainText(text)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 71 |\u001b[39m   }\n \u001b[90m 72 |\u001b[39m\n \u001b[90m 73 |\u001b[39m   \u001b[36masync\u001b[39m assertUrl(path\u001b[33m:\u001b[39m string) {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts",
+                            "column": 47,
+                            "line": 70
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#flash')\nTimeout: 10000ms\n\u001b[32m- Expected substring  - 1\u001b[39m\n\u001b[31m+ Received string     + 4\u001b[39m\n\n\u001b[32m- Your password is invalid\u001b[39m\n\u001b[31m+\u001b[39m\n\u001b[31m+             Your username is invalid!\u001b[39m\n\u001b[31m+             ×\u001b[39m\n\u001b[31m+ \u001b[43m          \u001b[49m\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#flash')\u001b[22m\n\u001b[2m    23 × locator resolved to <div id=\"flash\" data-alert=\"\" class=\"flash error\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"\u001b[22m\n\u001b[2m            Your username is invalid!\u001b[22m\n\u001b[2m            ×\u001b[22m\n\u001b[2m          \"\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\..\\pages\\BasePage.ts:70\n\n\u001b[0m \u001b[90m 68 |\u001b[39m\n \u001b[90m 69 |\u001b[39m   \u001b[36masync\u001b[39m assertText(selector\u001b[33m:\u001b[39m string\u001b[33m,\u001b[39m text\u001b[33m:\u001b[39m string) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 70 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector))\u001b[33m.\u001b[39mtoContainText(text)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 71 |\u001b[39m   }\n \u001b[90m 72 |\u001b[39m\n \u001b[90m 73 |\u001b[39m   \u001b[36masync\u001b[39m assertUrl(path\u001b[33m:\u001b[39m string) {\u001b[0m\n\u001b[2m    at LoginPage.assertText (C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts:70:47)\u001b[22m\n\u001b[2m    at LoginPage.assertFlashMessage (C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\LoginPage.ts:41:16)\u001b[22m\n\u001b[2m    at C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\tests\\specs\\login.spec.ts:48:21\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-09T11:56:48.060Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\test-results\\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\test-results\\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\test-results\\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\test-results\\login-Login-Tests-login-in-b9a8b-s-error-regression-negative-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts",
+                        "column": 47,
+                        "line": 70
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-28cf322aafb48b54e471",
+              "file": "login.spec.ts",
+              "line": 46,
+              "column": 7
+            },
+            {
+              "title": "empty credentials shows error @regression @negative",
+              "ok": true,
+              "tags": [
+                "login",
+                "regression",
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6985,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-09T11:57:11.245Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-7f6fac7172a8ef3b0c64",
+              "file": "login.spec.ts",
+              "line": 51,
+              "column": 7
+            },
+            {
+              "title": "[data-driven] login 1: \"tomsmith\" @regression",
+              "ok": true,
+              "tags": [
+                "login",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5829,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-09T11:57:18.544Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-c1c352a21fa48d4e95b0",
+              "file": "login.spec.ts",
+              "line": 59,
+              "column": 9
+            },
+            {
+              "title": "[data-driven] login 2: \"invalidUser\" @regression",
+              "ok": false,
+              "tags": [
+                "login",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15870,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#flash')\nExpected substring: \u001b[32m\"Your username is invalid\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#flash')\u001b[22m\n\u001b[2m    - waiting for\" https://the-internet.herokuapp.com/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://the-internet.herokuapp.com/login\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#flash')\nExpected substring: \u001b[32m\"Your username is invalid\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#flash')\u001b[22m\n\u001b[2m    - waiting for\" https://the-internet.herokuapp.com/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://the-internet.herokuapp.com/login\"\u001b[22m\n\n    at LoginPage.assertText (C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts:70:47)\n    at LoginPage.assertFlashMessage (C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\LoginPage.ts:41:16)\n    at C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\tests\\specs\\login.spec.ts:61:23",
+                        "location": {
+                          "file": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts",
+                          "column": 47,
+                          "line": 70
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\pages\\BasePage.ts:70\n\n\u001b[0m \u001b[90m 68 |\u001b[39m\n \u001b[90m 69 |\u001b[39m   \u001b[36masync\u001b[39m assertText(selector\u001b[33m:\u001b[39m string\u001b[33m,\u001b[39m text\u001b[33m:\u001b[39m string) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 70 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector))\u001b[33m.\u001b[39mtoContainText(text)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 71 |\u001b[39m   }\n \u001b[90m 72 |\u001b[39m\n \u001b[90m 73 |\u001b[39m   \u001b[36masync\u001b[39m assertUrl(path\u001b[33m:\u001b[39m string) {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts",
+                            "column": 47,
+                            "line": 70
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#flash')\nExpected substring: \u001b[32m\"Your username is invalid\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#flash')\u001b[22m\n\u001b[2m    - waiting for\" https://the-internet.herokuapp.com/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://the-internet.herokuapp.com/login\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\..\\pages\\BasePage.ts:70\n\n\u001b[0m \u001b[90m 68 |\u001b[39m\n \u001b[90m 69 |\u001b[39m   \u001b[36masync\u001b[39m assertText(selector\u001b[33m:\u001b[39m string\u001b[33m,\u001b[39m text\u001b[33m:\u001b[39m string) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 70 |\u001b[39m     \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector))\u001b[33m.\u001b[39mtoContainText(text)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 71 |\u001b[39m   }\n \u001b[90m 72 |\u001b[39m\n \u001b[90m 73 |\u001b[39m   \u001b[36masync\u001b[39m assertUrl(path\u001b[33m:\u001b[39m string) {\u001b[0m\n\u001b[2m    at LoginPage.assertText (C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts:70:47)\u001b[22m\n\u001b[2m    at LoginPage.assertFlashMessage (C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\LoginPage.ts:41:16)\u001b[22m\n\u001b[2m    at C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\tests\\specs\\login.spec.ts:61:23\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-09T11:57:24.403Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\test-results\\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\test-results\\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\test-results\\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\test-results\\login-Login-Tests-login-da-7a69b-in-2-invalidUser-regression-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\arvin\\Documents\\frameworks\\playwright-js\\pages\\BasePage.ts",
+                        "column": 47,
+                        "line": 70
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-9d92fff6866d9dcf6abd",
+              "file": "login.spec.ts",
+              "line": 59,
+              "column": 9
+            },
+            {
+              "title": "[data-driven] login 3: \"tomsmith\" @regression",
+              "ok": true,
+              "tags": [
+                "login",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6730,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-09T11:57:42.140Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-727198c44d35652d5d2f",
+              "file": "login.spec.ts",
+              "line": 59,
+              "column": 9
+            },
+            {
+              "title": "all login form fields are enabled @regression",
+              "ok": true,
+              "tags": [
+                "login",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6937,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-09T11:57:49.187Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-a8ed605a115fca6d4fc9",
+              "file": "login.spec.ts",
+              "line": 67,
+              "column": 7
+            },
+            {
+              "title": "username field can be cleared @regression",
+              "ok": true,
+              "tags": [
+                "login",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5334,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-09T11:57:56.143Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-ecd7bc39ada70e7d5322",
+              "file": "login.spec.ts",
+              "line": 71,
+              "column": 7
+            },
+            {
+              "title": "login page is displayed on load @smoke",
+              "ok": true,
+              "tags": [
+                "login",
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5452,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-07-09T11:58:01.503Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "41d3fd2474a19feb00a1-4cfd9fd8b2f65f3a3c1c",
+              "file": "login.spec.ts",
+              "line": 78,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-07-09T11:56:22.316Z",
+    "duration": 104886.36200000001,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

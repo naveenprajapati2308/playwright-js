@@ -1,0 +1,642 @@
+[
+  {
+    "id": "TC_AR_001",
+    "desc": "User Story 1 (25655) Story ID: US_AR_001 Title: Registration page access As a new architect, I want ",
+    "expected": "1 User should be able to open the MPHIDB ERP portal successfully. 2 �Registration� option should be "
+  },
+  {
+    "id": "TC_AR_002",
+    "desc": "User Story 2 (25656)  Story ID: US_AR_002 Title: Mobile and Email OTP verification As a new architec",
+    "expected": "1 User must be able to enter mobile number and receive OTP. 2 System should validate OTP correctly. "
+  },
+  {
+    "id": "TC_AR_003",
+    "desc": "User Story 3 (25657) Story ID: US_AR_003 Title: Enable Register button after verification As a new a",
+    "expected": "1 �Register� button should remain disabled until both OTPs are validated. 2 After successful validat"
+  },
+  {
+    "id": "TC_AR_004",
+    "desc": "User Story 4(25658)  Story ID: US_AR_004 Title: Receive credentials upon successful registration As ",
+    "expected": "1 System should auto-generate username and password after successful registration. 2 Credentials sho"
+  },
+  {
+    "id": "TC_AR_005",
+    "desc": "User Story 1 (25659) Story ID: US_AL_001 Title: Access to Login Page As an architect, I want to acce",
+    "expected": "1 �Login� option should be available on the portal homepage. 2 User should be prompted to select a u"
+  },
+  {
+    "id": "TC_AR_006",
+    "desc": "User Story 2 (25660)  Story ID: US_AL_002 Title: Login with Credentials As an architect, I want to l",
+    "expected": "1 System should allow entry of username, password, and captcha. 2 System should validate all login d"
+  },
+  {
+    "id": "TC_AR_007",
+    "desc": "User Story 3 (25661) Story ID: US_AL_003 Title: Redirect to Change Password Page on First Login As a",
+    "expected": "1 After first successful login, system must redirect to �Change Password� page. 2 Page should displa"
+  },
+  {
+    "id": "TC_AR_008",
+    "desc": "User Story 4 (25662)  Story ID: US_AL_004 Title: Update Password Successfully As an architect, I wan",
+    "expected": "1 User must enter old, new, and confirm password fields. 2 System should validate the old password a"
+  },
+  {
+    "id": "TC_AR_009",
+    "desc": "User Story 1 (25663) � Submit Application  As an Architect, I want to complete and submit my applica",
+    "expected": "1: System must display the architect type and allow changes before submission. 2: User must not be a"
+  },
+  {
+    "id": "TC_AR_010",
+    "desc": "Flow Test 1 (Individual)",
+    "expected": "1 User should land at mai page that is Dashboard. 2 User should get Logout button. 3 User should get"
+  },
+  {
+    "id": "TC_AR_011",
+    "desc": "",
+    "expected": "1 Manage application > Add new. 2 Observe application details,certicate details,other details,acknow"
+  },
+  {
+    "id": "TC_AR_012",
+    "desc": "",
+    "expected": "Verify following details are mandatory"
+  },
+  {
+    "id": "TC_AR_013",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect name (Certificate issued to),Gender,DOB,Upload latest photog"
+  },
+  {
+    "id": "TC_AR_014",
+    "desc": "",
+    "expected": "1 Verify Graduation field is mandatory with edit. 2 Verify separate button add quaificatin details. "
+  },
+  {
+    "id": "TC_AR_015",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect Name (Certificate Issued To) ,Council of Architecture,Upload"
+  },
+  {
+    "id": "TC_AR_016",
+    "desc": "",
+    "expected": "Verify Document Upload details- 1 Allow multiple file uploads having names. 2 Allow edit of inserted"
+  },
+  {
+    "id": "TC_AR_017",
+    "desc": "",
+    "expected": "Verify insert of project details - 1 Verify project name 2 Verify place. 3 Verify cost is inserted i"
+  },
+  {
+    "id": "TC_AR_018",
+    "desc": "",
+    "expected": "Verify mandatory fields to be insert- 1 Verify Member Of Institute of Town Planners Of India  2 Memb"
+  },
+  {
+    "id": "TC_AR_019",
+    "desc": "",
+    "expected": "Verify- 1 Enable Submit button when user provides consent on condition. 2 User should be able to vie"
+  },
+  {
+    "id": "TC_AR_020",
+    "desc": "",
+    "expected": "1 Verify user should be allowed to edit/modify all details before final submit."
+  },
+  {
+    "id": "TC_AR_021",
+    "desc": "",
+    "expected": "1 Verify application no is generating after submit."
+  },
+  {
+    "id": "TC_AR_022",
+    "desc": "Flow Test 2                                   (firm - Proprietorship Firm)",
+    "expected": "1 User should land at mai page that is Dashboard. 2 User should get Logout button. 3 User should get"
+  },
+  {
+    "id": "TC_AR_023",
+    "desc": "",
+    "expected": "1 Manage application > Add new. 2 Observe application details,certicate details,other details,acknow"
+  },
+  {
+    "id": "TC_AR_024",
+    "desc": "",
+    "expected": "Verify following details are mandatory"
+  },
+  {
+    "id": "TC_AR_025",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect name (Certificate issued to),Gender,DOB,Upload latest photog"
+  },
+  {
+    "id": "TC_AR_026",
+    "desc": "",
+    "expected": "1 Firm  registration number must  be unique           2 Firm GST number must be unique              "
+  },
+  {
+    "id": "TC_AR_027",
+    "desc": "",
+    "expected": "1 Verify Graduation field is mandatory with edit. 2 Verify separate button add quaificatin details. "
+  },
+  {
+    "id": "TC_AR_028",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect Name (Certificate Issued To) ,Council of Architecture,Upload"
+  },
+  {
+    "id": "TC_AR_029",
+    "desc": "",
+    "expected": "Verify Document Upload details- 1 Allow multiple file uploads having names. 2 Allow edit of inserted"
+  },
+  {
+    "id": "TC_AR_030",
+    "desc": "",
+    "expected": "Verify insert of project details - 1 Verify project name 2 Verify place. 3 Verify cost is inserted i"
+  },
+  {
+    "id": "TC_AR_031",
+    "desc": "",
+    "expected": "Shareholder are mandatory"
+  },
+  {
+    "id": "TC_AR_032",
+    "desc": "",
+    "expected": "Verify mandatory fields to be insert- 1 Verify Member Of Institute of Town Planners Of India  2 Memb"
+  },
+  {
+    "id": "TC_AR_033",
+    "desc": "",
+    "expected": "Verify- 1 Enable Submit button when user provides consent on condition. 2 User should be able to vie"
+  },
+  {
+    "id": "TC_AR_034",
+    "desc": "",
+    "expected": "1 Verify user should be allowed to edit/modify all details before final submit."
+  },
+  {
+    "id": "TC_AR_035",
+    "desc": "",
+    "expected": "1 Verify application no is generating after submit."
+  },
+  {
+    "id": "TC_AR_036",
+    "desc": "Flow Test 3                                    (Firm - Partnership Firm)",
+    "expected": "1 User should land at mai page that is Dashboard. 2 User should get Logout button. 3 User should get"
+  },
+  {
+    "id": "TC_AR_037",
+    "desc": "",
+    "expected": "1 Manage application > Add new. 2 Observe application details,certicate details,other details,acknow"
+  },
+  {
+    "id": "TC_AR_038",
+    "desc": "",
+    "expected": "Verify following details are mandatory"
+  },
+  {
+    "id": "TC_AR_039",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect name (Certificate issued to),Gender,DOB,Upload latest photog"
+  },
+  {
+    "id": "TC_AR_040",
+    "desc": "",
+    "expected": "1 Firm  registration number must  be unique           2 Firm GST number must be unique              "
+  },
+  {
+    "id": "TC_AR_041",
+    "desc": "",
+    "expected": "1 Verify Graduation field is mandatory with edit. 2 Verify separate button add quaificatin details. "
+  },
+  {
+    "id": "TC_AR_042",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect Name (Certificate Issued To) ,Council of Architecture,Upload"
+  },
+  {
+    "id": "TC_AR_043",
+    "desc": "",
+    "expected": "Verify Document Upload details- 1 Allow multiple file uploads having names. 2 Allow edit of inserted"
+  },
+  {
+    "id": "TC_AR_044",
+    "desc": "",
+    "expected": "Verify insert of project details - 1 Verify project name 2 Verify place. 3 Verify cost is inserted i"
+  },
+  {
+    "id": "TC_AR_045",
+    "desc": "",
+    "expected": "At least one shareholder should be"
+  },
+  {
+    "id": "TC_AR_046",
+    "desc": "",
+    "expected": "Verify mandatory fields to be insert- 1 Verify Member Of Institute of Town Planners Of India  2 Memb"
+  },
+  {
+    "id": "TC_AR_047",
+    "desc": "",
+    "expected": "Verify- 1 Enable Submit button when user provides consent on condition. 2 User should be able to vie"
+  },
+  {
+    "id": "TC_AR_048",
+    "desc": "",
+    "expected": "1 Verify user should be allowed to edit/modify all details before final submit."
+  },
+  {
+    "id": "TC_AR_049",
+    "desc": "",
+    "expected": "1 Verify application no is generating after submit."
+  },
+  {
+    "id": "TC_AR_050",
+    "desc": "Flow Test 4                                    (Private Limited Company (Pvt. Ltd.)",
+    "expected": "1 User should land at mai page that is Dashboard. 2 User should get Logout button. 3 User should get"
+  },
+  {
+    "id": "TC_AR_051",
+    "desc": "",
+    "expected": "1 Manage application > Add new. 2 Observe application details,certicate details,other details,acknow"
+  },
+  {
+    "id": "TC_AR_052",
+    "desc": "",
+    "expected": "Verify following details are mandatory"
+  },
+  {
+    "id": "TC_AR_053",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect name (Certificate issued to),Gender,DOB,Upload latest photog"
+  },
+  {
+    "id": "TC_AR_054",
+    "desc": "",
+    "expected": "1 Firm  registration number must  be unique           2 Firm GST number must be unique              "
+  },
+  {
+    "id": "TC_AR_055",
+    "desc": "",
+    "expected": "1 Verify Graduation field is mandatory with edit. 2 Verify separate button add quaificatin details. "
+  },
+  {
+    "id": "TC_AR_056",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect Name (Certificate Issued To) ,Council of Architecture,Upload"
+  },
+  {
+    "id": "TC_AR_057",
+    "desc": "",
+    "expected": "Verify Document Upload details- 1 Allow multiple file uploads having names. 2 Allow edit of inserted"
+  },
+  {
+    "id": "TC_AR_058",
+    "desc": "",
+    "expected": "Verify insert of project details - 1 Verify project name 2 Verify place. 3 Verify cost is inserted i"
+  },
+  {
+    "id": "TC_AR_059",
+    "desc": "",
+    "expected": "At least one shareholder should be"
+  },
+  {
+    "id": "TC_AR_060",
+    "desc": "",
+    "expected": "Verify mandatory fields to be insert- 1 Verify Member Of Institute of Town Planners Of India  2 Memb"
+  },
+  {
+    "id": "TC_AR_061",
+    "desc": "",
+    "expected": "Verify- 1 Enable Submit button when user provides consent on condition. 2 User should be able to vie"
+  },
+  {
+    "id": "TC_AR_062",
+    "desc": "",
+    "expected": "1 Verify user should be allowed to edit/modify all details before final submit."
+  },
+  {
+    "id": "TC_AR_063",
+    "desc": "",
+    "expected": "1 Verify application no is generating after submit."
+  },
+  {
+    "id": "TC_AR_064",
+    "desc": "Flow Test 5                                  (Public Limited Company (Ltd.)",
+    "expected": "1 User should land at mai page that is Dashboard. 2 User should get Logout button. 3 User should get"
+  },
+  {
+    "id": "TC_AR_065",
+    "desc": "",
+    "expected": "1 Manage application > Add new. 2 Observe application details,certicate details,other details,acknow"
+  },
+  {
+    "id": "TC_AR_066",
+    "desc": "",
+    "expected": "Verify following details are mandatory"
+  },
+  {
+    "id": "TC_AR_067",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect name (Certificate issued to),Gender,DOB,Upload latest photog"
+  },
+  {
+    "id": "TC_AR_068",
+    "desc": "",
+    "expected": "1 Firm  registration number must  be unique           2 Firm GST number must be unique              "
+  },
+  {
+    "id": "TC_AR_069",
+    "desc": "",
+    "expected": "1 Verify Graduation field is mandatory with edit. 2 Verify separate button add quaificatin details. "
+  },
+  {
+    "id": "TC_AR_070",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect Name (Certificate Issued To) ,Council of Architecture,Upload"
+  },
+  {
+    "id": "TC_AR_071",
+    "desc": "",
+    "expected": "Verify Document Upload details- 1 Allow multiple file uploads having names. 2 Allow edit of inserted"
+  },
+  {
+    "id": "TC_AR_072",
+    "desc": "",
+    "expected": "Verify insert of project details - 1 Verify project name 2 Verify place. 3 Verify cost is inserted i"
+  },
+  {
+    "id": "TC_AR_073",
+    "desc": "",
+    "expected": "At least one shareholder should be"
+  },
+  {
+    "id": "TC_AR_074",
+    "desc": "",
+    "expected": "Verify mandatory fields to be insert- 1 Verify Member Of Institute of Town Planners Of India  2 Memb"
+  },
+  {
+    "id": "TC_AR_075",
+    "desc": "",
+    "expected": "Verify- 1 Enable Submit button when user provides consent on condition. 2 User should be able to vie"
+  },
+  {
+    "id": "TC_AR_076",
+    "desc": "",
+    "expected": "1 Verify user should be allowed to edit/modify all details before final submit."
+  },
+  {
+    "id": "TC_AR_077",
+    "desc": "",
+    "expected": "1 Verify application no is generating after submit."
+  },
+  {
+    "id": "TC_AR_078",
+    "desc": "Flow Test 6                              (Limited Liability Partnership (LLP)",
+    "expected": "1 User should land at mai page that is Dashboard. 2 User should get Logout button. 3 User should get"
+  },
+  {
+    "id": "TC_AR_079",
+    "desc": "",
+    "expected": "1 Manage application > Add new. 2 Observe application details,certicate details,other details,acknow"
+  },
+  {
+    "id": "TC_AR_080",
+    "desc": "",
+    "expected": "Verify following details are mandatory"
+  },
+  {
+    "id": "TC_AR_081",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect name (Certificate issued to),Gender,DOB,Upload latest photog"
+  },
+  {
+    "id": "TC_AR_082",
+    "desc": "",
+    "expected": "1 Firm  registration number must  be unique           2 Firm GST number must be unique              "
+  },
+  {
+    "id": "TC_AR_083",
+    "desc": "",
+    "expected": "1 Verify Graduation field is mandatory with edit. 2 Verify separate button add quaificatin details. "
+  },
+  {
+    "id": "TC_AR_084",
+    "desc": "",
+    "expected": "1 Verify all mandatory fields-Architect Name (Certificate Issued To) ,Council of Architecture,Upload"
+  },
+  {
+    "id": "TC_AR_085",
+    "desc": "",
+    "expected": "Verify Document Upload details- 1 Allow multiple file uploads having names. 2 Allow edit of inserted"
+  },
+  {
+    "id": "TC_AR_086",
+    "desc": "",
+    "expected": "Verify insert of project details - 1 Verify project name 2 Verify place. 3 Verify cost is inserted i"
+  },
+  {
+    "id": "TC_AR_087",
+    "desc": "",
+    "expected": "At least one shareholder should be"
+  },
+  {
+    "id": "TC_AR_088",
+    "desc": "",
+    "expected": "Verify mandatory fields to be insert- 1 Verify Member Of Institute of Town Planners Of India  2 Memb"
+  },
+  {
+    "id": "TC_AR_089",
+    "desc": "",
+    "expected": "Verify- 1 Enable Submit button when user provides consent on condition. 2 User should be able to vie"
+  },
+  {
+    "id": "TC_AR_090",
+    "desc": "",
+    "expected": "1 Verify user should be allowed to edit/modify all details before final submit."
+  },
+  {
+    "id": "TC_AR_091",
+    "desc": "",
+    "expected": "1 Verify application no is generating after submit."
+  },
+  {
+    "id": "TC_AR_092",
+    "desc": "Firm Type",
+    "expected": "1 Verfiy Architect is able to change firm type from propritor to other & vice versa when applciation"
+  },
+  {
+    "id": "TC_AR_093",
+    "desc": "Unique Details",
+    "expected": "1 Verify GST should be unique 2 Already inserted GST can't be inserted again. 3 Throw error on GST d"
+  },
+  {
+    "id": "TC_AR_094",
+    "desc": "",
+    "expected": "1 Verify PAN should be unique 2 Already inserted PAN can't be inserted again. 3 Throw error on PAn d"
+  },
+  {
+    "id": "TC_AR_095",
+    "desc": "User Story 2 (25664)� Upload Documents  As an Architect, I want to upload all required documents so ",
+    "expected": "1: System must validate document formats and sizes. 2: All mandatory documents must be uploaded. 3: "
+  },
+  {
+    "id": "TC_AR_096",
+    "desc": "User Story 3 (25665) � View/Re-Submit Reverted Application  As an Architect, I want to update my app",
+    "expected": "1: Reverted applications must display all remarks from the Chief Architect. 2: Architect must be abl"
+  },
+  {
+    "id": "TC_AR_097",
+    "desc": "User Story 4 (25666) � Change Architect Type  As an Architect, I want the ability to change my categ",
+    "expected": "1: System must allow category change only before submission. 2: Changing category must refresh the a"
+  },
+  {
+    "id": "TC_AR_098",
+    "desc": "User Story 1 (25667) � Review Application  As a Chief Architect, I want to review architect applicat",
+    "expected": "1: System must display full application details. 2: System must show uploaded documents. 3: System m"
+  },
+  {
+    "id": "TC_AR_099",
+    "desc": "User Story 2 (25668) � Approve Application  As a Chief Architect, I want to approve valid applicatio",
+    "expected": "1: Approval must immediately update application status. 2: Payment option must be activated in the a"
+  },
+  {
+    "id": "TC_AR_100",
+    "desc": "User Story 3 (25669) � Revert Application  As a Chief Architect, I want to revert applications with ",
+    "expected": "1: Remarks are mandatory for revert. 2: Application must be routed back to architect�s login. 3: Sta"
+  },
+  {
+    "id": "TC_AR_101",
+    "desc": "User Story 4 (25670) � Activity Logs/History Trail As a Chief Architect, I want to view the activity",
+    "expected": "1: Logs must display activity name, date, time, and status. 2: Logs must include actions taken by bo"
+  },
+  {
+    "id": "TC_AR_102",
+    "desc": "User Story 1 (25671) � Select Payment Years (for First Payment)  As an architect, I want to select t",
+    "expected": "1: System must show only valid years based on certificate validity. 2: Selection cannot exceed maxim"
+  },
+  {
+    "id": "TC_AR_103",
+    "desc": "User Story 2 (25672) � Select Payment Years (After done first payment)  As an architect, I want to s",
+    "expected": "1: System must show only valid years based on certificate validity. 2: Selection cannot exceed maxim"
+  },
+  {
+    "id": "TC_AR_104",
+    "desc": "User Story 3 (25673) � Make Online Payment  As an architect, I want to pay my fees through multiple ",
+    "expected": "1: System must redirect to Unipay on clicking Pay Now. 2: Payment modes must include UPI, Debit Card"
+  },
+  {
+    "id": "TC_AR_105",
+    "desc": "User Story 4 (25674)� View Payment Summary  As an architect, I want to view a clear payment summary ",
+    "expected": "1: Summary must show registration fees, annual fees, total years, and total payable amount. 2: Pay N"
+  },
+  {
+    "id": "TC_AR_106",
+    "desc": "User Story 5(25675) � View Payment Records  As an architect, I want to view all my past payment hist",
+    "expected": "1: Payment Details tab must display receipt number, transaction ID, date, amount, and status. 2: Rec"
+  },
+  {
+    "id": "TC_AR_107",
+    "desc": "User Story 1 (25676)  Story ID: US_ALG_001 Title: Access View Logs Section As an architect or chief ",
+    "expected": "1�View Logs� tab should be available while clicking on the Manage Application and Payment menu. 2 Up"
+  },
+  {
+    "id": "TC_AR_108",
+    "desc": "User Story 2 (25677)  Story ID: US_ALG_002 Title: Display All Activity Details As an architect or ch",
+    "expected": "1 Each log must display:  2 Date/Time of the activity Activity Name (e.g., Application Submission, P"
+  },
+  {
+    "id": "TC_AR_109",
+    "desc": "User Story 3 (25678)  Story ID: US_ALG_003 Title: Filter or Sort Logs (Optional Feature) As an archi",
+    "expected": "1 Filters should include date range, status, and activity name. 2 Sorting should be possible in asce"
+  },
+  {
+    "id": "TC_AR_110",
+    "desc": "User Story 4 (25679)  Story ID: US_ALG_004 Title: Handle Empty or Error Scenarios As an architect or",
+    "expected": "1 If no logs are found, show: �No activity logs available.� 2 If a system error occurs, show: �Unabl"
+  },
+  {
+    "id": "TC_AR_111",
+    "desc": "US ID:  ARSEC-001 (28079) AS-W-1 Land Case Intake Forwarding (Div EE ? CA)  Story Point: 1    As a D",
+    "expected": "Verify- 1 Div EE must be able to select a Land ID and choose Forward to Chief Architect.  2 Div EE m"
+  },
+  {
+    "id": "TC_AR_112",
+    "desc": "Story ID: ARSEC-002 (28080) AS-W-2 Case Assignment & Execution Mode Selection (CA)  Story Point: 3  ",
+    "expected": "Verify- 1 CA must be able to open any Land ID with status Intake Submitted and select Assign & Selec"
+  },
+  {
+    "id": "TC_AR_113",
+    "desc": "Story ID: ARSEC-003 (28081) AS-W-3 Layout Preparation Task Routing (Architect/Asst Architect)  Story",
+    "expected": "Verify- 1 Assigned Architect/Asst Architect must be able to open the Land ID and select Create Layou"
+  },
+  {
+    "id": "TC_AR_114",
+    "desc": "Story ID: ARSEC-004 (28082) AS-W-4 Draftsman Layout Upload & Return (Draftsman ? Architect/Asst Arch",
+    "expected": "Verify- 1 Draftsman must be able to view Land IDs assigned to them.  2 Draftsman must be able to upl"
+  },
+  {
+    "id": "TC_AR_115",
+    "desc": "Story ID: ARSEC-005 (28083) AS-W-5 Review Cycle Between Architect/Asst Architect and Draftsman  Stor",
+    "expected": "Acceptance Criteria:  1 Architect/Asst Architect must be able to review the latest layout version an"
+  },
+  {
+    "id": "TC_AR_116",
+    "desc": "Story ID: ARSEC-006 (28084) AS-W-6 Submit Layout to CA for Validation (Architect/Asst Architect ? CA",
+    "expected": "Verify-  1 Architect/Asst Architect must be able to submit layout to CA only after selecting Finaliz"
+  },
+  {
+    "id": "TC_AR_117",
+    "desc": "Story ID: ARSEC-007 (28085) AS-W-7 CA Review / Revert / Finalize Layout (CA ? Architect/Asst Archite",
+    "expected": "Acceptance Criteria:  1 CA must be able to view layout version history and current version.  2 CA mu"
+  },
+  {
+    "id": "TC_AR_118",
+    "desc": "Story ID: ARSEC-008 (28086) AS-W-8 Forward Finalized Layout to Executive Engineer (CA ? EE) Story Po",
+    "expected": "Verify  1 CA must be able to forward Land ID to EE only when status is Layout Finalized.  2 CA must "
+  },
+  {
+    "id": "TC_AR_119",
+    "desc": "Story ID: ARSEC-009(28087) AS-W-9 EE Upload T&CP Permission + Building Plan Request Letter (EE ? CA)",
+    "expected": "Verify-  1 EE must be able to upload T&CP office permission document.  2 EE must be able to upload a"
+  },
+  {
+    "id": "TC_AR_120",
+    "desc": "Story ID: ARSEC-010(28088) AS-W-10 Re-Assign Building Drawing to Same Assignee (CA ? Architect/Asst ",
+    "expected": "Verify-  1 When CA receives building drawing request from EE, system must display the previously ass"
+  },
+  {
+    "id": "TC_AR_121",
+    "desc": "Story ID: ARSEC-011(28089) AS-W-11 Building Drawing Preparation Workflow (Repeat of Layout Workflow)",
+    "expected": "Verify-  1 System must support the same routing options as Layout: self upload OR forward to Draftsm"
+  },
+  {
+    "id": "TC_AR_122",
+    "desc": "Story ID: ARSEC-012 (28090) AS-W-12 Permission Tracking and Distribution (EE ? CA/Architect/Asst Arc",
+    "expected": "Verify-  1 EE must be able to upload permission documents with a Permission Type (T&CP / Nagar Nigam"
+  },
+  {
+    "id": "TC_AR_123",
+    "desc": "Flow 1",
+    "expected": "Verify business flow with this scenario- CA> In house>CA(notesheet chnaged)> asst arch>draftsman (do"
+  },
+  {
+    "id": "TC_AR_124",
+    "desc": "Flow 2",
+    "expected": "Verify business flow with this scenario- CA>IA>AA(Layout Plan)>CA(notesheet chnaged)>DF (one doc upd"
+  },
+  {
+    "id": "TC_AR_125",
+    "desc": "Flow 3",
+    "expected": "Verify business flow with this scenario- CA>IA>CA>IA>DF(all supporting doc added & building ,lyout) "
+  },
+  {
+    "id": "TC_AR_126",
+    "desc": "In house arch to Asst arch",
+    "expected": "Verify allow: In house architect > Asst architect"
+  },
+  {
+    "id": "TC_AR_127",
+    "desc": "Allow Notesheet onlt at Chief architect",
+    "expected": "Verify Chief architect to upload Notesheet file at his role only with multiple times."
+  },
+  {
+    "id": "TC_AR_128",
+    "desc": "File type upload validation",
+    "expected": "Verify allowed upload file type for"
+  }
+]

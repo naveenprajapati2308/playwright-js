@@ -1,0 +1,5 @@
+[
+  { "username": "tomsmith",    "password": "SuperSecretPassword!", "expectedMessage": "You logged into a secure area", "valid": true  },
+  { "username": "invalidUser", "password": "SuperSecretPassword!", "expectedMessage": "Your username is invalid",       "valid": false },
+  { "username": "tomsmith",    "password": "wrongPassword",        "expectedMessage": "Your password is invalid",       "valid": false }
+]
