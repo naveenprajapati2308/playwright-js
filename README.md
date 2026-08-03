@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Playwright JS Test Automation Framework
 
 A complete E2E test automation framework using **Playwright 1.41 + TypeScript** with full reporting support, including both regular Playwright specs and Cucumber BDD.
@@ -143,3 +144,7 @@ chmod +x run.sh && ./run.sh
 | Allure | Plugin | `allure-playwright` |
 | Headless by default | No | Yes |
 | Video on failure | No | Yes (`retain-on-failure`) |
+=======
+# playwright-js
+this is the standerd framwork for the autpmation scripting and validating the testcases with advance feature screenshot,video and reports 
+>>>>>>> dcd6800f7cd0fd168ebdd2a5cc0539863ee32d02
